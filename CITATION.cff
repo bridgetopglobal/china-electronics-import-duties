@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "Import duties, taxes and certificates for electronics from China: Chile, Peru, Colombia, Mexico, Ecuador, Saudi Arabia and the UAE"
+abstract: "What a company pays at customs, and which approvals it needs, when it imports self-service kiosks, computers, displays, service robots, UPS units, inverters or lithium batteries from China. 7 countries, 7 product groups, one row per combination; each row carries the date on which it was last checked against official sources. The same data runs the free import cost calculator at https://bridgetopglobal.com/import-cost-calculator/. General information, not tax or legal advice."
+authors:
+  - name: "Guangzhou Bridgetop Technology Co., Ltd. (Bridgetop)"
+    website: "https://bridgetopglobal.com"
+    city: Guangzhou
+    country: CN
+license: CC-BY-4.0
+url: "https://bridgetopglobal.com/import-cost-calculator/"
+repository-code: "https://github.com/bridgetopglobal/china-electronics-import-duties"
+keywords:
+  - import duties
+  - customs
+  - VAT
+  - HS code
+  - China
+  - Latin America
+  - Gulf Cooperation Council
+  - self-service kiosks
+  - inverters
+  - lithium batteries
+  - service robots
+version: "2026.12.19"
+date-released: "2026-12-19"
